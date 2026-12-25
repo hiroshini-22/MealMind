@@ -1,0 +1,142 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MealMind | Smart Meal Recommendation</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <!-- LOGIN PAGE -->
+    <section id="loginPage" class="login-page">
+        <div class="login-card">
+            <h1>🍽️ MealMind</h1>
+            <p class="subtitle">Your smart food companion</p>
+
+            <form id="loginForm">
+                <label>Email</label>
+                <input type="email" id="email" placeholder="Enter your email" required>
+
+                <label>Password</label>
+                <input type="password" id="password" placeholder="Enter password" required>
+
+                <button type="submit" class="primary-btn">Login</button>
+            </form>
+
+            <p class="login-note">
+                Demo login: use any valid email and password (at least 4 characters).
+            </p>
+        </div>
+    </section>
+
+    <!-- MAIN WEBSITE -->
+    <main id="mainApp" class="hidden">
+
+        <header class="navbar">
+            <h2>🍽️ MealMind</h2>
+            <div>
+                <span id="welcomeUser"></span>
+                <button id="logoutBtn" class="logout-btn">Logout</button>
+            </div>
+        </header>
+
+        <section class="hero">
+            <h1>Good food. Better decisions.</h1>
+            <p>Discover what to eat today with MealMind.</p>
+        </section>
+
+        <!-- DASHBOARD -->
+        <section class="stats">
+            <div class="stat-card">
+                <h3 id="totalMeals">0</h3>
+                <p>Total Meals</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="favouriteMeals">0</h3>
+                <p>Favourites</p>
+            </div>
+            <div class="stat-card">
+                <h3 id="pickedMeals">0</h3>
+                <p>Meals Picked</p>
+            </div>
+        </section>
+
+        <!-- ADD FOOD -->
+        <section class="section">
+            <h2>Add Your Food</h2>
+
+            <form id="foodForm" class="food-form">
+                <input type="text" id="foodName" placeholder="Food name" required>
+
+                <select id="foodCategory" required>
+                    <option value="">Select category</option>
+                    <option>Breakfast</option>
+                    <option>Lunch</option>
+                    <option>Dinner</option>
+                    <option>Snacks</option>
+                    <option>Dessert</option>
+                </select>
+
+                <input type="number" id="foodPrice" placeholder="Price (₹)" min="0" required>
+
+                <select id="foodTag">
+                    <option value="Quick">Quick</option>
+                    <option value="Veg">Veg</option>
+                    <option value="Spicy">Spicy</option>
+                    <option value="Cheap">Cheap</option>
+                </select>
+
+                <button type="submit" class="primary-btn">Add Food</button>
+            </form>
+        </section>
+
+        <!-- FOOD COLLECTION -->
+        <section class="section">
+            <h2>My Food Collection</h2>
+
+            <input type="search" id="searchFood" placeholder="Search food...">
+
+            <select id="filterCategory">
+                <option value="All">All Categories</option>
+                <option>Breakfast</option>
+                <option>Lunch</option>
+                <option>Dinner</option>
+                <option>Snacks</option>
+                <option>Dessert</option>
+            </select>
+
+            <div id="foodList" class="food-grid"></div>
+        </section>
+
+        <!-- RECOMMENDATION -->
+        <section class="recommendation">
+            <h2>Not sure what to eat?</h2>
+            <p>Let MealMind choose a meal for you.</p>
+
+            <select id="recommendCategory">
+                <option value="All">Any Category</option>
+                <option>Breakfast</option>
+                <option>Lunch</option>
+                <option>Dinner</option>
+                <option>Snacks</option>
+                <option>Dessert</option>
+            </select>
+
+            <button id="pickBtn" class="primary-btn">Recommend a Meal</button>
+
+            <div id="recommendResult" class="recommend-result">
+                Your recommendation will appear here.
+            </div>
+        </section>
+
+        <footer>
+            <p>© 2026 MealMind | Smart Meal Recommendation System</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
